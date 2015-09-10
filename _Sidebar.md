@@ -1,1 +1,1 @@
-Did you that uzopedia is own by a 20 years boy name Michael uzoma michael?
+Did you know that uzopedia is own by a 20 years boy name Michael uzoma michael?
